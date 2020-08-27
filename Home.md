@@ -1,4 +1,4 @@
 Welcome to the ku-poll wiki!
 
-* [[Vision statements]]
+* [[Vision Statements]]
 * [[Requirements]]
