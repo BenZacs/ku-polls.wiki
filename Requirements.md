@@ -1,6 +1,9 @@
-1. This poll is created for KU community who wants to conduct surveys and polls.
-2. This poll can specify a date range for the survey.
-3. This poll provides an ability to submit a choice on poll items and view or modify one's choice.
-4. This poll allows every user to see the results of a poll or survey.
-5. This poll's question is not visible to web visitors before the opening date.
-6. This poll's question and results can still be viewed after the closing date.
+1. This poll is created for who that wants to create surveys and polls.
+2. This poll can specify time period for the poll that can be vote.
+3. This poll can be created with question that answer with choice or text.
+4. This poll can be edited by user anytime in the tome period.
+5. In the end of the time period user will not be able to edit anything about poll that user created.
+6. All people that have the link can vote on that poll but they are not allowed to see the result of the poll until theend of the time period.
+
+
+
