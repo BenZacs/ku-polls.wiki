@@ -3,7 +3,7 @@
 3. This poll can be created with question that answer with choice or text.
 4. This poll can be edited by user anytime in the tome period.
 5. In the end of the time period user will not be able to edit anything about poll that user created.
-6. All people that have the link can vote on that poll but they are not allowed to see the result of the poll until theend of the time period.
+6. All people that have the link can vote on that poll but they are not allowed to see the result of the poll until the end of the time period.
 
 
 
